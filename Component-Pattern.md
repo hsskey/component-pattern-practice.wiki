@@ -1,2 +1,3 @@
-[w3](https://www.w3.org/WAI/ARIA/apg/patterns/)
-[web.dev](https://web.dev/patterns/components)
+- [w3](https://www.w3.org/WAI/ARIA/apg/patterns/)
+- [web.dev](https://web.dev/patterns/components)
+- [GUI Challenges](https://www.youtube.com/playlist?list=PLNYkxOF6rcIAaV1wwI9540OC_3XoIzMjQ)
